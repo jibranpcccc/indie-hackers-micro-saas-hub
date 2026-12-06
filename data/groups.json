@@ -1,5 +1,24 @@
 [
   {
+    "id": "build-in-public-reddit-13",
+    "title": "r/ProductHunters Launch Strategy Group",
+    "platform": "Reddit",
+    "category": "build-in-public",
+    "memberCount": "35,000+ members",
+    "description": "Collaborative subreddit where indie makers prepare Product Hunt launches, review assets, and exchange upvote-safe launch insights.",
+    "joinUrl": "https://www.reddit.com/r/ProductHunters/",
+    "tags": [
+      "build-in-public",
+      "reddit",
+      "producthunt",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-06"
+  },
+  {
     "id": "stripe-revenue-reddit-12",
     "title": "r/growmybusiness Marketing & Growth",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-02"
   },
   {
@@ -1081,24 +1100,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "build-in-public-reddit-13",
-    "title": "r/ProductHunters Launch Strategy Group",
-    "platform": "Reddit",
-    "category": "build-in-public",
-    "memberCount": "35,000+ members",
-    "description": "Collaborative subreddit where indie makers prepare Product Hunt launches, review assets, and exchange upvote-safe launch insights.",
-    "joinUrl": "https://www.reddit.com/r/ProductHunters/",
-    "tags": [
-      "build-in-public",
-      "reddit",
-      "producthunt",
-      "verified"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
   },
   {
     "id": "bootstrapped-startups-reddit-14",
