@@ -1,5 +1,24 @@
 [
   {
+    "id": "saas-builders-discord-18",
+    "title": "SaaS Growth & Engineering Discord",
+    "platform": "Discord",
+    "category": "saas builders",
+    "memberCount": "22,000+ members",
+    "description": "High-signal Discord server focusing on multi-tenant architecture, Stripe Billing integration, SOC2 compliance, and churn prevention.",
+    "joinUrl": "https://discord.gg/saas",
+    "tags": [
+      "saas-builders",
+      "discord",
+      "engineering",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "build-in-public-discord-16",
     "title": "r/buildinpublic Creator Collective",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -1157,24 +1176,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "saas-builders-discord-18",
-    "title": "SaaS Growth & Engineering Discord",
-    "platform": "Discord",
-    "category": "saas builders",
-    "memberCount": "22,000+ members",
-    "description": "High-signal Discord server focusing on multi-tenant architecture, Stripe Billing integration, SOC2 compliance, and churn prevention.",
-    "joinUrl": "https://discord.gg/saas",
-    "tags": [
-      "saas-builders",
-      "discord",
-      "engineering",
-      "verified"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
   },
   {
     "id": "saas-builders-discord-19",
