@@ -1,5 +1,24 @@
 [
   {
+    "id": "saas-builders-discord-20",
+    "title": "Reactiflux React & TypeScript Discord",
+    "platform": "Discord",
+    "category": "saas builders",
+    "memberCount": "150,000+ members",
+    "description": "The premier React, React Native, and TypeScript community with over 150k members sharing component libraries, state management, and SSR patterns.",
+    "joinUrl": "https://discord.gg/reactiflux",
+    "tags": [
+      "saas-builders",
+      "discord",
+      "react",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "saas-builders-discord-19",
     "title": "Web Development Official Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -1195,24 +1214,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "saas-builders-discord-20",
-    "title": "Reactiflux React & TypeScript Discord",
-    "platform": "Discord",
-    "category": "saas builders",
-    "memberCount": "150,000+ members",
-    "description": "The premier React, React Native, and TypeScript community with over 150k members sharing component libraries, state management, and SSR patterns.",
-    "joinUrl": "https://discord.gg/reactiflux",
-    "tags": [
-      "saas-builders",
-      "discord",
-      "react",
-      "verified"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
   },
   {
     "id": "bootstrapped-startups-discord-21",
